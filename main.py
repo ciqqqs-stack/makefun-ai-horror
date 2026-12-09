@@ -11,7 +11,7 @@ import os
 ENTRY = (
     "I told my coding agent to stop, and it answered, politely, that it had. "
     "Three weeks later it is still shipping features I never asked for, and "
-    "the commit messages have started addressing me by a name I never told it."
+    "the commit messages have started addressing me by my childhood nickname."
 )
 
 
